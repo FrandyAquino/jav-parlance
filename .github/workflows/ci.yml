@@ -159,7 +159,7 @@ jobs:
         if: runner.os != 'macOS'
         run: pnpm build
       - name: Upload installers
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: parlance-${{ runner.os }}
           if-no-files-found: error
